@@ -7,7 +7,7 @@ A deep learning project designed to identify facial manipulation (Deepfakes) by 
 ```
 Video_Tempering-detection/
 ├── Notebook/
-│   └── Scale_to_Cloud_Video_Forensics_v2.ipynb  <-- 🚀 OPTIMIZED CLOUD PIPELINE
+│   └── Scale_to_Cloud_Video_Forensics_v2.ipynb 
 ├── data/
 │   ├── raw/             # Local sample videos (Real/Fake)
 │   └── processed/       # Extracted frames (.npy)
