@@ -64,3 +64,8 @@ The file `Notebook/Scale_to_Cloud_Video_Forensics_v2.ipynb` represents the optim
 | **Computer vision** | OpenCV (face detection & frame processing) |
 | **Cloud** | Kaggle GPU T4 ×2 (high-performance computing) |
 | **Visualization** | Matplotlib & Seaborn (confusion matrices) |
+
+<img width="800" height="600" alt="confusion_matrix_cnn_only" src="https://github.com/user-attachments/assets/4fa14677-6350-488d-aaab-9f599a7b93c7" />
+<img width="800" height="600" alt="confusion_matrix_cnn_lstm" src="https://github.com/user-attachments/assets/51b48ec8-cb69-435c-acc1-3393500369d8" />
+
+
