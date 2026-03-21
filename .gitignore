@@ -1,0 +1,11 @@
+# Ignore the data folders (too big for GitHub)
+data/
+outputs/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
